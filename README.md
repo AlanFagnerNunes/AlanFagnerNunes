@@ -58,10 +58,7 @@ Também utilizo Inteligência Artificial como aliada no desenvolvimento de softw
 
 ### 📊 Estatísticas do GitHub
 
-<p align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=alanfagnernunes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alanfagnernunes&layout=compact&theme=tokyonight" />
-</p>
+
 
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=alanfagnernunes&theme=tokyonight" />
